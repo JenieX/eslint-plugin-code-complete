@@ -5,6 +5,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0](https://github.com/JenieX/eslint-plugin-code-complete/compare/v1.6.1...v1.7.0) (2026-12-25)
+
+
+### Features
+
+* add coupling detection rules for high cohesion low coupling ([98f74e6](https://github.com/JenieX/eslint-plugin-code-complete/commit/98f74e69b23b9bb1b3e5158f5d0ad5bdc3ec1eb2))
+* Add low-class-cohesion rule implementation: detects classes with multiple responsibilities using LCOM4-like metrics. Includes customizable minimum class length and updates to associated tests. ([39c1f02](https://github.com/JenieX/eslint-plugin-code-complete/commit/39c1f02ad1792bb1cd55b2113e4f0adad7b8bcba))
+* Add low-class-cohesion rule to ESLint configuration and update integration tests to include new rule. ([a5f02e8](https://github.com/JenieX/eslint-plugin-code-complete/commit/a5f02e8e6cf30a191d2f2bea95b7aa31550e3a61))
+* add max-function-length and prefer-early-return rules ([fdb1e05](https://github.com/JenieX/eslint-plugin-code-complete/commit/fdb1e0548606d7f5cd4ee706bc5c404cc3463d51))
+* add max-function-length and prefer-early-return rules ([75566f2](https://github.com/JenieX/eslint-plugin-code-complete/commit/75566f20963d57f7cfd934a1fa490f38ebdbf5e2))
+* add max-nesting-depth rule to enforce code readability ([e4c7f46](https://github.com/JenieX/eslint-plugin-code-complete/commit/e4c7f46ecf40ab63f79e1446028d45cfaf252d2b))
+* add no-feature-envy rule ([a702e8e](https://github.com/JenieX/eslint-plugin-code-complete/commit/a702e8eca8f8b58151b5afbc3670321c1879cec7))
+* add no-feature-envy rule ([e91ad36](https://github.com/JenieX/eslint-plugin-code-complete/commit/e91ad36a638a84b2018ff551af5058c81df9ce0c))
+* Enhance low-function-cohesion rule: updated message format to include function name, disconnected parts count, average sharing percentage, and threshold. Improved analysis function to return detailed cohesion metrics. ([04ffd53](https://github.com/JenieX/eslint-plugin-code-complete/commit/04ffd53fbc5e8a86fa3d58527bb53317b1cc5afd))
+* enhance rule error messages with actionable context ([a88fca3](https://github.com/JenieX/eslint-plugin-code-complete/commit/a88fca33d8fa2ac4a8e4aa9fd30aa828968aeee3))
+* modernize project with ESLint flat ([dbde920](https://github.com/JenieX/eslint-plugin-code-complete/commit/dbde9200457cff5d6d24c4136c905ac069fc742c))
+
+
+### Bug Fixes
+
+* Fix message formatting in low-function-cohesion test for consistency with single quotes. ([18f8bde](https://github.com/JenieX/eslint-plugin-code-complete/commit/18f8bde814a32db3dffc536780d7e30f5eabe012))
+* support ESLint 10 by using context.sourceCode ([7cfc272](https://github.com/JenieX/eslint-plugin-code-complete/commit/7cfc2720439c55842a9a7fd7214fc6cf4a452790)), closes [#14](https://github.com/JenieX/eslint-plugin-code-complete/issues/14)
+* support ESLint 10 by using context.sourceCode property ([114cb14](https://github.com/JenieX/eslint-plugin-code-complete/commit/114cb144362a7573271ea4842301140ce8b5bac7))
+* update documentation to use pnpm and add CLAUDE.md ([61c5a14](https://github.com/JenieX/eslint-plugin-code-complete/commit/61c5a14f5ffbf563d375ae12180125ea3343a137))
+
 ## [1.6.1](https://github.com/aryelu/eslint-plugin-code-complete/compare/v1.6.0...v1.6.1) (2026-08-24)
 
 
